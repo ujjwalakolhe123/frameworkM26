@@ -14,3 +14,9 @@ def read_third_row():
     un2 = row[1]
     pwd2 = row[2]
     return un2,pwd2
+
+def read_fourth_row():
+    row = sheet.row_values(3)  #row=[1,'standard_user','wrong_password']
+    un3 = row[1]
+    pwd3 = row[2]
+    return un3,pwd3
